@@ -1,8 +1,8 @@
 # allweather
 
-# 🌤️ Jetpack Compose Weather App
+# 🌤️ Weather App in Jetpack Compose 
 
-This is a sample Android Weather App built using **Jetpack Compose**, **Hilt**, **Retrofit**, and **Google Places API**. It fetches the user's current location, displays the weather information using OpenWeatherMap API, and allows users to search cities using a Compose-based search box with Google Places Autocomplete.
+This is a Weather App built using **Jetpack Compose**, **Hilt**, **Retrofit**, and **Google Places API**. It fetches the user's current location, displays the weather information using OpenWeatherMap API, and allows users to search cities using a Compose-based search box with Google Places Autocomplete.
 
 ---
 
@@ -56,8 +56,4 @@ This is a sample Android Weather App built using **Jetpack Compose**, **Hilt**, 
 ├── utils/ # GPS check, Location utilities
 ├── viewmodel/ # HomeViewModel
 └── MainActivity.kt # Entry point
-
-
-## Tools Used
-ChatGPT is used to generate figma screen for weather forcasting
 
